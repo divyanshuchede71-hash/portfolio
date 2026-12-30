@@ -3,85 +3,330 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact Me</title>
+    <meta
+      name="description"
+      content="Contact Divyanshu Chede — open to internships, research collaborations, hackathons and web or Python projects. Send a message or reach out directly by email or phone."
+    />
+    <meta name="author" content="Divyanshu Chede" />
+    <meta name="theme-color" content="#03034b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact | Divyanshu Chede" />
+    <meta
+      property="og:description"
+      content="Get in touch with Divyanshu Chede for internships, research collaborations, hackathons and project work."
+    />
+    <meta property="og:url" content="https://divyanshuchede71-hash.github.io/portfolio/contactme.html" />
+    <meta name="twitter:card" content="summary" />
+    <title>Contact | Divyanshu Chede</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script src="js/init.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/contactme.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
 
   <body>
-    <header>
-      <nav>
-        <div class="left">My Portfolio :)</div>
-        <div class="right">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contactme.html">Contact me</a></li>
-          </ul>
-        </div>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html">Divyanshu</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contactme.html" aria-current="page">Contact me</a></li>
+        </ul>
       </nav>
     </header>
-    <main>
-      <section class="contactSection">
-        <span class="text-gray" style="display: block; margin-bottom: 10px;">Let's build something together or just connect!</span>
-        <h1>Contact Me</h1>
 
-        <div class="contact-container">
-            <div class="contact-info">
-                <h2>Direct & Professional Contact</h2>
-                <p>Feel free to reach out directly via email or phone for project ideas, freelance inquiries, or collaborations. I look forward to connecting!</p>
-                <p>
-                    <strong>Email:</strong> 
-                    <a href="mailto:divyanshuchede71@gmail.com">divyanshuchede71@gmail.com</a>
-                </p>
-                <p>
-                    <strong>Phone:</strong> 
-                    <a href="tel:+919309291459">+91 9309291459</a>
-                </p>
-                <p>
-                    <strong>LinkedIn:</strong> 
-                    <a href="https://www.linkedin.com/in/dchede24" target="_blank">linkedin.com/in/dchede24</a>
-                </p>
-                <p>
-                    <strong>GitHub:</strong> 
-                    <a href="https://github.com/divyanshuchede71-hash" target="_blank">github.com/divyanshuchede71-hash</a>
-                </p>
-                
-                <div class="social-links">
-                    <h3>Connect on Social Media</h3>
-                    <p>
-                        <strong>Instagram:</strong>
-                        <a href="https://www.instagram.com/divyanshuchede?igsh=MjZnMW43eGI3amz0" target="_blank">divyanshuchede</a>
-                    </p>
-                    <p>
-                        <strong>Facebook:</strong>
-                        <a href="https://www.facebook.com/divyanshu.chede" target="_blank">divyanshuchede</a>
-                        
-                    </p>
-                </div>
-            </div>
-        </div>
+    <main id="main">
+      <section class="page-header container">
+        <span class="eyebrow">Let's connect</span>
+        <h1>Contact Me</h1>
+        <p>
+          Have an internship opportunity, a research collaboration, a project idea or
+          just want to say hello? Send a message below or reach out directly — I'd be
+          glad to connect.
+        </p>
+        <span class="availability">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to Work — Internships, Research &amp; Projects
+        </span>
       </section>
 
-      <hr />
+      <section class="container" aria-label="Contact information and message form">
+        <div class="contact-grid">
+          <div class="contact-side">
+            <article class="contact-card card" data-reveal>
+              <span class="availability">
+                <span class="status-dot" aria-hidden="true"></span>
+                Open to Work
+              </span>
+              <h2>Open to opportunities</h2>
+              <p>
+                I'm actively looking for internships, research collaborations, hackathons
+                and real-world projects where I can contribute with Python, web
+                development, DSA and data skills.
+              </p>
+              <div class="role-list" aria-label="Opportunities I am open to">
+                <span class="role-pill">Software Development Intern</span>
+                <span class="role-pill">Python Developer Intern</span>
+                <span class="role-pill">Web Developer Intern</span>
+                <span class="role-pill">AI / ML Research Intern</span>
+                <span class="role-pill">Research Collaboration</span>
+                <span class="role-pill">Remote · Hybrid · Nagpur</span>
+              </div>
+            </article>
+
+            <article class="contact-card card" data-reveal>
+              <h2>Direct contact</h2>
+              <p>
+                Prefer email or a quick call? Reach me directly through any of the
+                details below.
+              </p>
+              <ul class="contact-list">
+                <li class="contact-item">
+                  <span class="contact-label">Email</span>
+                  <div class="contact-value-row">
+                    <a href="mailto:divyanshuchede71@gmail.com">divyanshuchede71@gmail.com</a>
+                    <button
+                      class="copy-btn"
+                      type="button"
+                      data-copy="divyanshuchede71@gmail.com"
+                      aria-label="Copy email address"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+919309291459">+91 9309291459</a>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-label">Location</span>
+                  <span class="value">Nagpur, Maharashtra, India</span>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/dchede/"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    linkedin.com/in/dchede/
+                  </a>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-label">GitHub</span>
+                  <a
+                    href="https://github.com/divyanshuchede71-hash"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    github.com/divyanshuchede71-hash
+                  </a>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-label">LeetCode</span>
+                  <a
+                    href="https://leetcode.com/u/divyanshuchede/"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    leetcode.com/u/divyanshuchede/
+                  </a>
+                </li>
+              </ul>
+
+              <div class="contact-actions">
+                <a
+                  class="btn btn-outline"
+                  href="assets/Divyanshu_Chede_Resume.docx"
+                  download="Divyanshu_Chede_Resume.docx"
+                >
+                  Download Resume
+                </a>
+              </div>
+
+              <div class="contact-socials">
+                <h3>Elsewhere on the web</h3>
+                <ul class="social-list">
+                  <li>
+                    <a
+                      href="https://github.com/divyanshuchede71-hash"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      GitHub
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.linkedin.com/in/dchede/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      LinkedIn
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://leetcode.com/u/divyanshuchede/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      LeetCode
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.instagram.com/divyanshuchede?igsh=MjZnMW43eGI3amz0"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      Instagram
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.facebook.com/divyanshu.chede"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      Facebook
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <article class="contact-card card form-card" data-reveal>
+            <h2>Send a message</h2>
+            <p>
+              Fill in the form and your message goes straight to my inbox. Required
+              fields are marked with <span aria-hidden="true">*</span>.
+            </p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Full name <span aria-hidden="true">*</span></label>
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    required
+                    maxlength="80"
+                    placeholder="Your name"
+                    aria-describedby="name-error"
+                  />
+                  <span class="field-error" id="name-error" aria-live="polite"></span>
+                </div>
+
+                <div class="field">
+                  <label for="email">Email address <span aria-hidden="true">*</span></label>
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                    maxlength="254"
+                    placeholder="you@example.com"
+                    aria-describedby="email-error"
+                  />
+                  <span class="field-error" id="email-error" aria-live="polite"></span>
+                </div>
+
+                <div class="field full">
+                  <label for="subject">What is this about? <span aria-hidden="true">*</span></label>
+                  <select id="subject" name="subject" required aria-describedby="subject-error">
+                    <option value="">Select a topic</option>
+                    <option value="Internship opportunity">Internship opportunity</option>
+                    <option value="Research collaboration">Research collaboration</option>
+                    <option value="Project inquiry">Project inquiry</option>
+                    <option value="Hackathon or team">Hackathon or team</option>
+                    <option value="General hello">General hello</option>
+                  </select>
+                  <span class="field-error" id="subject-error" aria-live="polite"></span>
+                </div>
+
+                <div class="field full">
+                  <label for="message">Message <span aria-hidden="true">*</span></label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    required
+                    minlength="10"
+                    maxlength="2000"
+                    placeholder="Tell me a little about the opportunity, project or idea..."
+                    aria-describedby="message-hint message-error"
+                  ></textarea>
+                  <span class="field-hint" id="message-hint">10–2000 characters.</span>
+                  <span class="field-error" id="message-error" aria-live="polite"></span>
+                </div>
+
+                <div class="hp-field" aria-hidden="true">
+                  <label for="website">Website (leave this empty)</label>
+                  <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+                </div>
+              </div>
+
+              <div class="form-footer">
+                <p>
+                  Your details are only used to reply to your message — never shared or
+                  added to a mailing list.
+                </p>
+                <button class="btn btn-primary" type="submit" id="contact-submit">
+                  Send message
+                </button>
+              </div>
+
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+              <noscript>
+                <p class="form-status is-error is-visible">
+                  The contact form needs JavaScript. You can email me directly at
+                  <a href="mailto:divyanshuchede71@gmail.com">divyanshuchede71@gmail.com</a>.
+                </p>
+              </noscript>
+            </form>
+          </article>
+        </div>
+      </section>
     </main>
-    <footer>
-      <div class="footer">
-        <div class="first">
-          <h2>Divyanshu's Portfolio</h2>
-          <p style="color: gray; font-size: 0.9rem">
-            Passionate CSE student and aspiring Web Developer.
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <h3>Divyanshu Chede</h3>
+          <p>
+            CSE student at Government College of Engineering, Nagpur (Class of 2029,
+            currently in 4th semester) — building Python tools, web experiences and AI
+            experiments.
           </p>
         </div>
-        <div class="second">
-          <h2>Quick Links</h2>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
@@ -90,22 +335,49 @@
             <li><a href="contactme.html">Contact Me</a></li>
           </ul>
         </div>
-        <div class="third">
-          <h2>Contact</h2>
-          <p style="color: gray">Email: divyanshuchede71@gmail.com</p>
-          <p style="color: gray">Phone: +91 9309291459</p>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><a href="mailto:divyanshuchede71@gmail.com">divyanshuchede71@gmail.com</a></p>
+          <p><a href="tel:+919309291459">+91 9309291459</a></p>
+          <p>Nagpur, Maharashtra, India</p>
         </div>
-        <div class="fourth">
-          <h2>Connect</h2>
-          <p>
-            <a href="https://www.linkedin.com/in/dchede24">
-            LinkedIn</a></p>
-          <p><a href="https://github.com/divyanshuchede71-hash">GitHub</a></p>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li>
+              <a href="https://www.linkedin.com/in/dchede/" target="_blank" rel="noopener">
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/divyanshuchede71-hash"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://leetcode.com/u/divyanshuchede/"
+                target="_blank"
+                rel="noopener"
+              >
+                LeetCode
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
-      <div class="footer-rights">
-        Copyright &#169;| All Rights Reserved
+      <div class="footer-bottom">
+        <p>Copyright &#169; <span id="year">2026</span> Divyanshu Chede | All Rights Reserved</p>
       </div>
     </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>

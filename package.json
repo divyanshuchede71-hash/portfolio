@@ -1,0 +1,16 @@
+{
+  "name": "divyanshu-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Divyanshu Chede — static site with a Node.js + SQLite contact backend.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node --watch server/index.mjs",
+    "test": "node --test",
+    "messages": "node scripts/messages.mjs"
+  }
+}

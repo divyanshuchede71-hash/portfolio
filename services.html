@@ -3,111 +3,230 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Services</title>
+    <meta
+      name="description"
+      content="Services and capabilities of Divyanshu Chede — front-end web development, Python tools and automation, data cleaning and analysis, DSA problem solving, AI/ML research support and technical documentation."
+    />
+    <meta name="author" content="Divyanshu Chede" />
+    <meta name="theme-color" content="#03034b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Services & Capabilities | Divyanshu Chede" />
+    <meta
+      property="og:description"
+      content="Front-end development, Python tools, data preparation, DSA problem solving and research support — open to internships and collaborations."
+    />
+    <meta property="og:url" content="https://divyanshuchede71-hash.github.io/portfolio/services.html" />
+    <meta name="twitter:card" content="summary" />
+    <title>Services | Divyanshu Chede</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script src="js/init.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/services.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
 
   <body>
-    <header>
-      <nav>
-        <div class="left">My Portfolio :)</div>
-        <div class="right">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contactme.html">Contact me</a></li>
-          </ul>
-        </div>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html">Divyanshu</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contactme.html">Contact me</a></li>
+        </ul>
       </nav>
     </header>
-    <main>
-      <section class="servicesSection">
-        <span
-          class="text-gray"
-          style="display: block; margin-bottom: 10px"
-          >What I can offer</span
-        >
-        <h1>My Services</h1>
 
+    <main id="main">
+      <section class="page-header container">
+        <span class="eyebrow">What I can offer</span>
+        <h1>Services &amp; Capabilities</h1>
+        <p>
+          Practical, well-documented work across web development, Python tooling, data
+          preparation and research support — grounded in strong computer science
+          fundamentals.
+        </p>
+        <span class="availability">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to internships &amp; project collaborations
+        </span>
+      </section>
+
+      <section class="container" aria-label="Services">
         <div class="service-grid">
-          <div class="service-box">
-            <h2>Front-End Development</h2>
+          <article class="service-card" data-reveal>
+            <span class="service-number">01</span>
+            <h2>Front-End &amp; Responsive Web Development</h2>
             <p>
-              Building beautiful, fast, and responsive user interfaces that
-              provide an excellent user experience across all devices.
+              Clean, fast and mobile-friendly interfaces built with semantic HTML, modern
+              CSS and JavaScript.
             </p>
-            <ul>
-              <li>Responsive Web Design (HTML, CSS)</li>
+            <ul class="check-list">
+              <li>Responsive, mobile-first layouts</li>
               <li>Interactive UI with JavaScript</li>
-              <li>Website optimization for speed</li>
-              <li>Fixing UI/UX issues</li>
+              <li>Tailwind CSS &amp; React fundamentals</li>
+              <li>WordPress and clean UI/UX polish</li>
             </ul>
-          </div>
+          </article>
 
-          <div class="service-box">
-            <h2>Freelance Web Projects</h2>
+          <article class="service-card" data-reveal>
+            <span class="service-number">02</span>
+            <h2>Python Tools &amp; Automation</h2>
             <p>
-              Taking on small to medium-sized web projects, helping individuals
-              and businesses establish a strong online presence.
+              Turning logic into practical Python utilities and small applications with
+              clear, maintainable structure.
             </p>
-            <ul>
-              <li>Landing Page Development</li>
-              <li>Personal Portfolio Websites</li>
-              <li>Simple Blog and Information Sites</li>
-              <li>Custom HTML/CSS template implementation</li>
+            <ul class="check-list">
+              <li>Python scripts and utilities</li>
+              <li>Logic-focused mini applications</li>
+              <li>String manipulation &amp; input validation</li>
+              <li>Data preparation and processing scripts</li>
             </ul>
-          </div>
+          </article>
 
-          <div class="service-box">
-            <h2>Coding & Problem Solving</h2>
+          <article class="service-card" data-reveal>
+            <span class="service-number">03</span>
+            <h2>Data Cleaning &amp; Analysis</h2>
             <p>
-              Applying strong foundational knowledge in Computer Science to solve
-              logical and algorithmic challenges efficiently.
+              Organising raw information into structured, usable datasets and presenting
+              clear findings.
             </p>
-            <ul>
-              <li>
-                Data Structures and Algorithms (DSA) implementation
-              </li>
-              <li>Code review and optimization</li>
-              <li>General programming tasks (using C/C++)</li>
-              <li>Mentorship for beginners (HTML/CSS/JS)</li>
+            <ul class="check-list">
+              <li>Data cleaning and preprocessing</li>
+              <li>Data preparation for analysis</li>
+              <li>Simple reports and visual summaries</li>
+              <li>Structured documentation of results</li>
             </ul>
-          </div>
+          </article>
 
-          <div class="service-box">
-            <h2>Open Source Contribution</h2>
+          <article class="service-card" data-reveal>
+            <span class="service-number">04</span>
+            <h2>DSA &amp; Problem Solving</h2>
             <p>
-              Actively contributing to open-source projects, focusing on code
-              improvements, bug fixes, and documentation.
+              Applying strong Data Structures &amp; Algorithms fundamentals to write
+              efficient, reliable code.
             </p>
-            <ul>
-              <li>Submitting Pull Requests (PRs)</li>
-              <li>Improving project documentation</li>
-              <li>Bug reporting and fixing</li>
-              <li>Feature implementation (beginner-level)</li>
+            <ul class="check-list">
+              <li>DSA problem solving in Python and C/C++</li>
+              <li>Algorithm design and complexity awareness</li>
+              <li>Debugging and code refinement</li>
+              <li>Hackathon-style rapid prototyping</li>
             </ul>
-          </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <span class="service-number">05</span>
+            <h2>AI / ML &amp; Research Support</h2>
+            <p>
+              Foundational AI/ML knowledge applied to academic research and
+              Python-assisted analysis.
+            </p>
+            <ul class="check-list">
+              <li>AI-based expert system research support</li>
+              <li>Foundational AI/ML and LLM (Basic) knowledge</li>
+              <li>Python-based research utilities</li>
+              <li>Data preparation and technical documentation</li>
+            </ul>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <span class="service-number">06</span>
+            <h2>Web Projects &amp; Collaboration</h2>
+            <p>
+              Supporting small web projects end-to-end, from structure and styling to
+              documentation and handover.
+            </p>
+            <ul class="check-list">
+              <li>Portfolio, landing and information pages</li>
+              <li>Tailwind CSS and WordPress implementation</li>
+              <li>Git/GitHub version control workflow</li>
+              <li>Team coordination and technical documentation</li>
+            </ul>
+          </article>
         </div>
       </section>
 
-      <hr />
-    </main>
-    <footer>
-      <div class="footer">
-        <div class="first">
-          <h3>Divyanshuchede71-hash</h3>
-          <p style="color: gray; font-size: 0.9rem"></p>
+      <section class="section container process-section" id="process">
+        <div class="section-head center" data-reveal>
+          <span class="eyebrow">How I work</span>
+          <h2>A clear, reliable process</h2>
+          <p>
+            From the first conversation to final handover, I keep communication direct
+            and the work easy to follow.
+          </p>
         </div>
-        <div class="second">
-          <h2>Quick Links</h2>
+
+        <div class="process-grid">
+          <article class="process-step" data-reveal>
+            <span class="step-number">01</span>
+            <h3>Understand the goal</h3>
+            <p>Clarify requirements, audience, constraints and what success looks like.</p>
+          </article>
+          <article class="process-step" data-reveal>
+            <span class="step-number">02</span>
+            <h3>Plan &amp; design</h3>
+            <p>Break the work into clear steps and choose the simplest reliable approach.</p>
+          </article>
+          <article class="process-step" data-reveal>
+            <span class="step-number">03</span>
+            <h3>Build &amp; test</h3>
+            <p>Develop the solution with clean code and test it across devices and edge cases.</p>
+          </article>
+          <article class="process-step" data-reveal>
+            <span class="step-number">04</span>
+            <h3>Document &amp; hand over</h3>
+            <p>Provide clear documentation so the work is easy to use, maintain and extend.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="cta-panel" data-reveal>
+          <div>
+            <h2>Have a project or role in mind?</h2>
+            <p>
+              Share what you're working on and I'll get back to you with a clear,
+              practical way forward.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="contactme.html">Get in touch</a>
+            <a class="btn btn-outline" href="projects.html">See my projects</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <h3>Divyanshu Chede</h3>
+          <p>
+            CSE student at Government College of Engineering, Nagpur (Class of 2029,
+            currently in 4th semester) — building Python tools, web experiences and AI
+            experiments.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
@@ -116,24 +235,48 @@
             <li><a href="contactme.html">Contact Me</a></li>
           </ul>
         </div>
-        <div class="third">
-          <h2>Contact</h2>
-          <p style="color: gray">Email: divyanshuchede71@gmail.com</p>
-          <p style="color: gray">Phone: +91 9309291459</p>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><a href="mailto:divyanshuchede71@gmail.com">divyanshuchede71@gmail.com</a></p>
+          <p><a href="tel:+919309291459">+91 9309291459</a></p>
+          <p>Nagpur, Maharashtra, India</p>
         </div>
-        <div class="fourth">
-          <h2>Connect</h2>
-          <p>
-            <a href="https://www.linkedin.com/in/dchede24"> LinkedIn</a>
-          </p>
-          <p>
-            <a href="https://github.com/divyanshuchede71-hash">GitHub</a>
-          </p>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li>
+              <a href="https://www.linkedin.com/in/dchede/" target="_blank" rel="noopener">
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/divyanshuchede71-hash"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://leetcode.com/u/divyanshuchede/"
+                target="_blank"
+                rel="noopener"
+              >
+                LeetCode
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
-      <div class="footer-rights">
-        Copyright &#169; | All Rights Reserved
+      <div class="footer-bottom">
+        <p>Copyright &#169; <span id="year">2026</span> Divyanshu Chede | All Rights Reserved</p>
       </div>
     </footer>
+
+    <script src="js/main.js"></script>
   </body>
 </html>

@@ -3,123 +3,484 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Divyanshu Chede — Computer Science Engineering student at Government College of Engineering, Nagpur (Class of 2029, currently in 4th semester), building with Python, web technologies and AI. Open to internships, research and real-world projects."
+    />
+    <meta name="author" content="Divyanshu Chede" />
+    <meta name="theme-color" content="#03034b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Divyanshu Chede | CSE Student & Developer" />
+    <meta
+      property="og:description"
+      content="B.Tech CSE student at GCE Nagpur (Class of 2029, 4th semester) — Python, web development, DSA and applied AI research. Open to work."
+    />
+    <meta property="og:url" content="https://divyanshuchede71-hash.github.io/portfolio/" />
+    <meta
+      property="og:image"
+      content="https://divyanshuchede71-hash.github.io/portfolio/photos/hiwithlap.png"
+    />
+    <meta name="twitter:card" content="summary" />
+    <title>Divyanshu Chede | Computer Science Engineering Student &amp; Developer</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script src="js/init.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Divyanshu Chede",
+        "jobTitle": "Computer Science Engineering Student & Developer",
+        "url": "https://divyanshuchede71-hash.github.io/portfolio/",
+        "email": "mailto:divyanshuchede71@gmail.com",
+        "telephone": "+91-9309291459",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nagpur",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        },
+        "alumniOf": "Government College of Engineering, Nagpur",
+        "sameAs": [
+          "https://github.com/divyanshuchede71-hash",
+          "https://www.linkedin.com/in/dchede/",
+          "https://leetcode.com/u/divyanshuchede/"
+        ]
+      }
+    </script>
   </head>
 
   <body>
-    <header>
-      <nav>
-        <div class="left">My Portfolio :)</div>
-        <div class="right">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html">Divyanshu</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contactme.html">Contact me</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero container">
+        <div class="hero-copy">
+          <div class="hero-badges">
+            <span class="eyebrow">Computer Science Engineering Student</span>
+            <span class="availability">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to Work
+            </span>
+          </div>
+          <h1 class="hero-title">Hi, I'm <span class="accent">Divyanshu Chede</span></h1>
+          <p class="hero-role">I am a <span id="typed-text">CSE Student (4th Semester)</span></p>
+          <p class="hero-lead">
+            B.Tech Computer Science and Engineering student at
+            <strong>Government College of Engineering, Nagpur</strong> (Class of 2029),
+            currently in my <strong>4th semester</strong>. I build full-stack web apps,
+            Python tools and applied AI experiments, contribute to research, and enjoy
+            solving problems with <strong>Data Structures &amp; Algorithms</strong>.
+          </p>
+          <div class="hero-tags" aria-label="Quick profile highlights">
+            <span class="hero-tag">B.Tech CSE '29</span>
+            <span class="hero-tag">4th Semester</span>
+            <span class="hero-tag">GCE Nagpur</span>
+            <span class="hero-tag">Research Assistant</span>
+            <span class="hero-tag">Hackathons &amp; DSA</span>
+          </div>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="assets/Divyanshu_Chede_Resume.docx"
+              download="Divyanshu_Chede_Resume.docx"
+            >
+              Download Resume
+            </a>
+            <a class="btn btn-outline" href="projects.html">View Projects</a>
+            <a class="btn btn-outline" href="contactme.html">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="photos/hiwithlap.png"
+            alt="Illustration of Divyanshu Chede waving while working on a laptop"
+            width="408"
+            height="612"
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+
+      <section class="container" aria-label="Quick highlights">
+        <div class="stats-grid" data-reveal>
+          <div class="stat">
+            <span class="stat-value">B.Tech CSE '29</span>
+            <span class="stat-label">Government College of Engineering, Nagpur</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">4th Semester</span>
+            <span class="stat-label">Currently pursuing</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">1 First Prize + 1 Runner-Up</span>
+            <span class="stat-label">AI &amp; ML technical paper presentations</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Research Assistant</span>
+            <span class="stat-label">GCE Nagpur · since Sep 2025</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="education">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Where I am currently studying</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="edu-card" data-reveal>
+            <div class="edu-top">
+              <h3>B.Tech in Computer Science and Engineering (CSE)</h3>
+              <span class="date-badge">2025 – 2029</span>
+            </div>
+            <p class="edu-org">Government College of Engineering, Nagpur</p>
+            <p class="muted">Class of 2029 · Currently in 4th semester</p>
+          </article>
+
+          <article class="edu-card" data-reveal>
+            <div class="edu-top">
+              <h3>Class XII — Higher Secondary (Science)</h3>
+              <span class="date-badge">2024 – 2025</span>
+            </div>
+            <p class="edu-org">St Paul Jr College, Nagpur</p>
+            <p class="muted">Class X — TRGPS, Nagpur</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="highlights">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">What I have been up to</span>
+          <h2>Highlights</h2>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card" data-reveal>
+            <span class="card-kicker">Awards</span>
+            <h3>Awards &amp; Research Presentations</h3>
+            <p>
+              Won <strong>1 First Prize</strong> and <strong>1 Runner-Up</strong> award
+              at inter-college and national-level technical paper presentation
+              competitions in AI &amp; Machine Learning.
+            </p>
+          </article>
+
+          <article class="card" data-reveal>
+            <span class="card-kicker">Experience</span>
+            <h3>Research Assistant</h3>
+            <p>
+              Supporting applied research at Government College of Engineering, Nagpur
+              on an <strong>AI-based expert system</strong> and a separate study on
+              <strong>psychological and behavioral data</strong>, contributing
+              Python-based utilities and data preparation.
+            </p>
+          </article>
+
+          <article class="card" data-reveal>
+            <span class="card-kicker">Beyond the classroom</span>
+            <h3>Hackathons &amp; DSA</h3>
+            <p>
+              Participated in <strong>several hackathons</strong> and coding
+              competitions, with strong problem-solving skills and expertise in
+              <strong>Data Structures &amp; Algorithms (DSA)</strong> using Python, C and
+              C++. <a
+                class="text-link"
+                href="https://leetcode.com/u/divyanshuchede/"
+                target="_blank"
+                rel="noopener"
+              >LeetCode profile ↗</a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="projects-preview">
+        <div class="section-head split-head" data-reveal>
+          <div>
+            <span class="eyebrow">Things I have built</span>
+            <h2>Featured Projects</h2>
+          </div>
+          <a class="text-link" href="projects.html">View all projects →</a>
+        </div>
+
+        <div class="grid grid-2">
+          <article class="card home-project-card" data-reveal>
+            <span class="date-badge">2026 · Personal Project</span>
+            <h3>Kinetic — Motion Lab</h3>
+            <p>
+              A mobile-first motion and object tracking web app with live camera,
+              uploaded video and demo modes. Uses TensorFlow.js and COCO-SSD for
+              on-device subject detection, with a motion heatmap, session history,
+              CSV/JSON export and offline PWA support.
+            </p>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">TensorFlow.js</span>
+              <span class="tag">Computer Vision</span>
+              <span class="tag">PWA</span>
+            </div>
+            <div class="home-card-links">
+              <a class="text-link" href="projects.html#kinetic-motion-lab">Explore project →</a>
+              <a
+                class="text-link"
+                href="https://github.com/divyanshuchede71-hash/motion-tracker"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="card home-project-card" data-reveal>
+            <span class="date-badge">12/2026 · Metro-Hackathon · Team Project</span>
+            <h3>UdyogMitra — Industrial Spare-Parts &amp; Logistics Platform</h3>
+            <p>
+              A demand-first spare-part discovery, procurement and route-matched delivery
+              platform for factories. Contributed SOS broadcast, live delivery tracking,
+              register-photo AI scan, borrow &amp; replace IOU, corridor relay and
+              refer &amp; earn across a React + TypeScript frontend and Node.js API.
+            </p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">Supabase</span>
+            </div>
+            <div class="home-card-links">
+              <a class="text-link" href="projects.html#udyogmitra">Explore project →</a>
+              <a
+                class="text-link"
+                href="https://github.com/KartikHariramani/Metro-Hackathon"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="card home-project-card" data-reveal>
+            <span class="date-badge">10/2026 · Hacktober Fest AI Hackathon · Team Phantom</span>
+            <h3>VYOM+ — AI Trust Layer for GST Invoices</h3>
+            <p>
+              A hackathon project designing an AI verification layer for handwritten,
+              scanned and digital GST invoices. Combined PaddleOCR and Qwen2.5-VL
+              extraction with deterministic GST and arithmetic validation, targeted
+              re-reads and per-field evidence statuses.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">PaddleOCR</span>
+              <span class="tag">Qwen2.5-VL</span>
+            </div>
+            <div class="home-card-links">
+              <a class="text-link" href="projects.html#vyom-gst-invoice">Explore project →</a>
+              <a
+                class="text-link"
+                href="https://github.com/divyanshuchede71-hash/GST-Invoice-System"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="card home-project-card" data-reveal>
+            <span class="date-badge">09/2026 · Personal Project</span>
+            <h3>Equii — AI Cashflow Guardian</h3>
+            <p>
+              A full-stack cash-flow protection and forecasting platform with an Express
+              + SQLite REST backend and a React 19 + Vite + Tailwind CSS frontend. Includes
+              a 14-day forecast, risk scoring, savings goals, notifications and a Guardian
+              insight engine.
+            </p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Express</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Tailwind CSS</span>
+            </div>
+            <div class="home-card-links">
+              <a class="text-link" href="projects.html#equii">Explore project →</a>
+              <a
+                class="text-link"
+                href="https://github.com/divyanshuchede71-hash/Equii"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="toolkit">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">What I work with</span>
+          <h2>Core Toolkit</h2>
+        </div>
+
+        <div class="toolkit-card" data-reveal>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">C++</span>
+            <span class="tag">C</span>
+            <span class="tag">Java (Basic)</span>
+            <span class="tag">SQL</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">React</span>
+            <span class="tag">WordPress</span>
+            <span class="tag">Django (Basic)</span>
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">Data Structures &amp; Algorithms (DSA)</span>
+            <span class="tag">Data Cleaning &amp; Processing</span>
+            <span class="tag">AI / ML (Foundational)</span>
+            <span class="tag">LLMs (Basic)</span>
+            <span class="tag">DBMS</span>
+            <span class="tag">Technical Documentation</span>
+          </div>
+        </div>
+
+        <p class="section-note">
+          Want the full picture? <a href="about.html#skills">See my skills by category</a>
+          or <a href="projects.html">browse my projects</a>.
+        </p>
+      </section>
+
+      <section class="container" id="open-to-work">
+        <div class="open-panel" data-reveal>
+          <div class="open-copy">
+            <span class="availability">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to Work
+            </span>
+            <h2>Ready to contribute to internships, research and real-world projects</h2>
+            <p>
+              I'm looking for opportunities where I can apply Python, web development,
+              DSA and data skills, learn from experienced teams, and deliver dependable
+              work. Open to remote, hybrid and Nagpur-based roles.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="contactme.html">Let's talk</a>
+              <a class="btn btn-outline" href="assets/Divyanshu_Chede_Resume.docx" download="Divyanshu_Chede_Resume.docx">
+                Download Resume
+              </a>
+            </div>
+          </div>
+          <div class="open-side" aria-label="Roles and opportunities I am open to">
+            <span class="role-pill">Software Development Intern</span>
+            <span class="role-pill">Python Developer Intern</span>
+            <span class="role-pill">Web Developer Intern</span>
+            <span class="role-pill">AI / ML Research Intern</span>
+            <span class="role-pill">Research Collaboration</span>
+            <span class="role-pill">Remote · Hybrid · Nagpur</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <h3>Divyanshu Chede</h3>
+          <p>
+            CSE student at Government College of Engineering, Nagpur (Class of 2029,
+            currently in 4th semester) — building Python tools, web experiences and AI
+            experiments.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="services.html">Services</a></li>
             <li><a href="projects.html">Projects</a></li>
-            <li><a href="contactme.html">Contact me</a></li>
+            <li><a href="contactme.html">Contact Me</a></li>
           </ul>
         </div>
-      </nav>
-    </header>
-    <main>
-      <section class="firstSection">
-        <div class="leftSection">
-          My name is <span class="purple">Divyanshu.</span>
-          <div>I am a</div>
-          <div>
-            <span id="typed-text"></span>
-          </div>
-          <div class="buttons">
-            <a href="assets/resume1.docx" download="resume1.docx">
-              <button class="btn"> Download Resume</button>
-            </a>
-            <a href="https://github.com/divyanshuchede71-hash" target="_blank">
-              <button class="btn">Visit Github</button>
-            </a>
-          </div>
-        </div>
-        <div class="rightSection">
-          <img src="photos/hiwithlap.png" alt="Background illustration" />
-        </div>
-      </section>
-      <hr />
 
-      <section class="secondSection">
-        <span class="text-gray">Where I am currently studying</span>
-        <h1>Education</h1>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><a href="mailto:divyanshuchede71@gmail.com">divyanshuchede71@gmail.com</a></p>
+          <p><a href="tel:+919309291459">+91 9309291459</a></p>
+          <p>Nagpur, Maharashtra, India</p>
+        </div>
 
-        <div class="education-box">
-          <h2>B.Tech in Computer Science and Engineering (CSE)</h2>
-          <p><strong>Government College Of Engineering Nagpur</strong></p>
-          <p class="date">Expected Graduation: 2029</p>
-          <p class="date">Status: First Year (Started 2025)</p>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <div class="footer">
-        <div class="first">
-          <h3>Divyanshuchede71-hash</h3>
-          <p style="color: gray; font-size: 0.9rem">
-            
-          </p>
-        </div>
-        <div class="second">
-          <h2>Quick Links</h2>
+        <div class="footer-col">
+          <h4>Connect</h4>
           <ul>
-               <li><a href="index.html">Home</a></li>
-               <li><a href="about.html">About</a></li>
-               <li><a href="services.html">Services</a></li>
-               <li><a href="projects.html">Projects</a></li>
-               <li><a href="contactme.html">Contact Me</a></li>
+            <li>
+              <a href="https://www.linkedin.com/in/dchede/" target="_blank" rel="noopener">
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/divyanshuchede71-hash"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://leetcode.com/u/divyanshuchede/"
+                target="_blank"
+                rel="noopener"
+              >
+                LeetCode
+              </a>
+            </li>
           </ul>
-        </div>
-        <div class="third">
-          <h2>Contact</h2>
-          <p style="color: gray">Email: divyanshuchede71@gmail.com</p>
-          <p style="color: gray">Phone: +91 9309291459</p>
-        </div>
-        <div class="fourth">
-          <h2>Connect</h2>
-          <p>
-            <a href="https://www.linkedin.com/in/dchede24" target="_blank">
-            LinkedIn
-            </a>
-          </p>
-          <p>
-            <a href="https://github.com/divyanshuchede71-hash" target="_blank">
-            GitHub
-            </a>
-          </p>
         </div>
       </div>
-      <div class="footer-rights">
-        Copyright &#169; | All Rights Reserved
+      <div class="footer-bottom">
+        <p>Copyright &#169; <span id="year">2026</span> Divyanshu Chede | All Rights Reserved</p>
       </div>
     </footer>
 
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <script>
-      var typed = new Typed("#typed-text", {
-        strings: [
-          "CSE Student",
-          '<span class="violet">Web Developer</span>',
-          "Software Developer",
-          '<span class="violet">Coder',
-          "Freelancer",
-          '<span class="violet">Open Source Contributor',
-        ],
-        typeSpeed: 75,
-        backSpeed: 100,
-        loop: true,
-      });
-    </script>
+    <script src="js/main.js"></script>
   </body>
 </html>

@@ -1,28 +1,21 @@
-# Simple workflow for deploying static content to GitHub Pages
+# Deploys only the public static portfolio files to GitHub Pages.
 name: Deploy static content to Pages
 
 on:
-  # Runs on pushes targeting the default branch
   push:
     branches: ["main"]
-
-  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
   pages: write
   id-token: write
 
-# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
-# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
   group: "pages"
   cancel-in-progress: false
 
 jobs:
-  # Single deploy job since we're just deploying
   deploy:
     environment:
       name: github-pages
@@ -31,13 +24,24 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Assemble public site
+        run: |
+          mkdir -p _site/css _site/js _site/photos _site/assets
+          cp index.html about.html services.html projects.html contactme.html robots.txt sitemap.xml _site/
+          cp css/style.css _site/css/
+          cp js/init.js js/config.js js/main.js _site/js/
+          cp photos/* _site/photos/
+          cp assets/favicon.svg assets/Divyanshu_Chede_Resume.docx _site/assets/
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          path: "_site"
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

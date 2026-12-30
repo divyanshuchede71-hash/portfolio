@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://divyanshuchede71-hash.github.io/portfolio/sitemap.xml

@@ -3,64 +3,484 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Projects</title>
+    <meta
+      name="description"
+      content="Projects by Divyanshu Chede — Kinetic Motion Lab, UdyogMitra, VYOM+ GST Invoice AI, Equii, Professional Web Portfolio, Interactive Travel Experience Page and Automated Python Logic Suite."
+    />
+    <meta name="author" content="Divyanshu Chede" />
+    <meta name="theme-color" content="#03034b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Projects | Divyanshu Chede" />
+    <meta
+      property="og:description"
+      content="Full-stack, AI and web projects by Divyanshu Chede — including Kinetic Motion Lab, UdyogMitra and VYOM+."
+    />
+    <meta property="og:url" content="https://divyanshuchede71-hash.github.io/portfolio/projects.html" />
+    <meta name="twitter:card" content="summary" />
+    <title>Projects | Divyanshu Chede</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script src="js/init.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
 
   <body>
-    <header>
-      <nav>
-        <div class="left">My Portfolio :)</div>
-        <div class="right">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contactme.html">Contact me</a></li>
-          </ul>
-        </div>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="index.html">Divyanshu</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open navigation menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contactme.html">Contact me</a></li>
+        </ul>
       </nav>
     </header>
-    <main>
-      <section class="projectsSection">
-        <span class="text-gray" style="display: block; margin-bottom: 10px;">My journey in code so far</span>
-        <h1>My Projects</h1>
-        <div class="project-container">
-            <div class="project-card">
-                <h2>Early Algorithmic Implementations</h2>
-                <p>Initial attempts at solving classic computer science problems, exploring data structures and foundational logic in a programming environment.</p>
-                <div class="tags">
-                    <span class="tag">C/C++</span>
-                    <span class="tag">Algorithms</span>
-                    <span class="tag">Logic</span>
-                </div>
-            </div>
 
-            <div class="empty-state">
-                <p>More projects are currently under development. Check back later!</p>
+    <main id="main">
+      <section class="page-header container">
+        <span class="eyebrow">My journey in code so far</span>
+        <h1>Projects</h1>
+        <p>
+          Selected work across full-stack web platforms, applied AI, Python logic and
+          responsive interfaces — built individually and with hackathon teams.
+        </p>
+      </section>
+
+      <section class="container" aria-label="Project list">
+        <div class="filter-bar" role="group" aria-label="Filter projects by category" data-reveal>
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">
+            All Projects
+          </button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">
+            Web
+          </button>
+          <button class="filter-btn" type="button" data-filter="python" aria-pressed="false">
+            Python
+          </button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">
+            AI &amp; Vision
+          </button>
+        </div>
+        <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
+
+        <div class="project-list">
+          <article
+            class="project-card"
+            id="kinetic-motion-lab"
+            data-project
+            data-category="ai web"
+            data-reveal
+          >
+            <div class="project-head">
+              <h2>Kinetic — Motion Lab</h2>
+              <span class="date-badge">2026 · Personal Project</span>
             </div>
+            <p>
+              A mobile-first web application that tracks movement and recognises subjects
+              through a live camera, uploaded video or built-in demo scene.
+            </p>
+            <ul class="bullet-list">
+              <li>
+                Built three capture modes (Camera, Video and Demo) backed by a
+                real-time motion heatmap and subject activity tracking.
+              </li>
+              <li>
+                Integrated <strong>TensorFlow.js</strong> and <strong>COCO-SSD</strong>
+                to detect and label people, vehicles and everyday objects on-device.
+              </li>
+              <li>
+                Added session history, CSV/JSON export, offline PWA caching and a
+                motion-only fallback when the model cannot load.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">TensorFlow.js</span>
+              <span class="tag">COCO-SSD</span>
+              <span class="tag">Computer Vision</span>
+              <span class="tag">Canvas</span>
+              <span class="tag">PWA</span>
+            </div>
+            <div class="project-links">
+              <a
+                class="text-link"
+                href="https://splendid-tarsier-6d94fb.netlify.app"
+                target="_blank"
+                rel="noopener"
+              >
+                Live Demo ↗
+              </a>
+              <a
+                class="text-link"
+                href="https://github.com/divyanshuchede71-hash/motion-tracker"
+                target="_blank"
+                rel="noopener"
+              >
+                View on GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            id="udyogmitra"
+            data-project
+            data-category="web ai"
+            data-reveal
+          >
+            <div class="project-head">
+              <h2>UdyogMitra — Industrial Spare-Parts &amp; Logistics Platform</h2>
+              <span class="date-badge">12/2026 · Metro-Hackathon · Team Project</span>
+            </div>
+            <p>
+              A demand-first spare-part discovery, procurement and route-matched delivery
+              platform for traditional factories in Nagpur / MIHAN / Butibori MIDC,
+              built with a hackathon team.
+            </p>
+            <ul class="bullet-list">
+              <li>
+                Built six core features: <strong>SOS broadcast</strong>, live delivery
+                tracking, register-photo AI scan, borrow &amp; replace 48-hour IOU,
+                corridor relay and refer &amp; earn.
+              </li>
+              <li>
+                Implemented backend routes and integrations for AI part extraction,
+                notifications and photo uploads, plus frontend pages for factory,
+                supplier, tracking and referral flows.
+              </li>
+              <li>
+                Authored the combined Supabase migration (SOS broadcasts, driver
+                locations, register scans, borrow loans, corridor relay, referrals) and
+                expanded the project README.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">Socket.IO</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a
+                class="text-link"
+                href="https://metro-hackathon-theta.vercel.app"
+                target="_blank"
+                rel="noopener"
+              >
+                Live Demo ↗
+              </a>
+              <a
+                class="text-link"
+                href="https://github.com/KartikHariramani/Metro-Hackathon"
+                target="_blank"
+                rel="noopener"
+              >
+                View Team Repo on GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            id="vyom-gst-invoice"
+            data-project
+            data-category="ai python"
+            data-reveal
+          >
+            <div class="project-head">
+              <h2>VYOM+ — AI Trust Layer for GST Invoices</h2>
+              <span class="date-badge">10/2026 · Hacktober Fest AI Hackathon · Team Phantom</span>
+            </div>
+            <p>
+              A hackathon project with Team Phantom designing an AI verification layer
+              that checks handwritten, scanned and digital GST invoices before they enter
+              accounting workflows.
+            </p>
+            <ul class="bullet-list">
+              <li>
+                Designed a four-stage pipeline — <strong>Read, Verify, Recover,
+                Explain</strong> — combining PaddleOCR and Qwen2.5-VL for independent
+                invoice extraction.
+              </li>
+              <li>
+                Specified deterministic GST and arithmetic rule checks (GSTIN, tax,
+                totals and dates) with targeted field re-reads and per-field evidence
+                statuses of Verified, Warning or Needs Review.
+              </li>
+              <li>
+                Planned a local-first <strong>Streamlit</strong> review interface powered
+                by Ollama, with structured JSON and CSV export.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">PaddleOCR</span>
+              <span class="tag">Qwen2.5-VL</span>
+              <span class="tag">Ollama</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">pandas</span>
+            </div>
+            <div class="project-links">
+              <a
+                class="text-link"
+                href="https://github.com/divyanshuchede71-hash/GST-Invoice-System"
+                target="_blank"
+                rel="noopener"
+              >
+                View on GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            id="equii"
+            data-project
+            data-category="web"
+            data-reveal
+          >
+            <div class="project-head">
+              <h2>Equii — AI Cashflow Guardian</h2>
+              <span class="date-badge">09/2026 · Personal Project</span>
+            </div>
+            <p>
+              A full-stack cash-flow protection and forecasting platform for individuals
+              and businesses to track money flow, plan savings goals and anticipate
+              shortfalls.
+            </p>
+            <ul class="bullet-list">
+              <li>
+                Built a REST backend with <strong>Express</strong> and
+                <strong>SQLite</strong> covering accounts, transactions, bulk imports,
+                savings goals, notifications, action tracking and feedback capture.
+              </li>
+              <li>
+                Implemented a 14-day cash-flow forecast, risk scoring and a Guardian
+                insight engine that turns spending patterns into actionable alerts.
+              </li>
+              <li>
+                Paired the API with a <strong>React 19 + Vite + Tailwind CSS</strong>
+                frontend scaffold, with demo data seeding for local testing.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Express</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">REST API</span>
+            </div>
+            <div class="project-links">
+              <a
+                class="text-link"
+                href="https://github.com/divyanshuchede71-hash/Equii"
+                target="_blank"
+                rel="noopener"
+              >
+                View on GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            id="travel-experience"
+            data-project
+            data-category="web"
+            data-reveal
+          >
+            <div class="project-head">
+              <h2>Interactive Travel Experience Page</h2>
+              <span class="date-badge">11/2025 – 01/2026</span>
+            </div>
+            <p>
+              A dynamic travel-themed web application that helps users explore
+              destinations through structured content and clear visual insights.
+            </p>
+            <ul class="bullet-list">
+              <li>
+                Developed a dynamic travel web application using
+                <strong>JavaScript and CSS</strong> with an engaging, easy-to-explore
+                interface.
+              </li>
+              <li>
+                Implemented structured content organisation and navigation that simulates
+                a real-world service platform.
+              </li>
+              <li>
+                Generated clear sentiment insights and presented results through simple
+                visual reports, refining branding and functional clarity over several
+                iterations.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">CSS</span>
+              <span class="tag">UI/UX</span>
+              <span class="tag">Sentiment Insights</span>
+              <span class="tag">Web Application</span>
+            </div>
+            <div class="project-links">
+              <a
+                class="text-link"
+                href="https://github.com/divyanshuchede71-hash/The-Ultimate-Travel-Experience-Page"
+                target="_blank"
+                rel="noopener"
+              >
+                View on GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            id="python-suite"
+            data-project
+            data-category="python"
+            data-reveal
+          >
+            <div class="project-head">
+              <h2>Automated Python Logic Suite</h2>
+              <span class="date-badge">11/2025 – 01/2026</span>
+            </div>
+            <p>
+              A collection of logic-based Python applications built during a 100-day
+              Python intensive to strengthen algorithmic thinking and clean coding habits.
+            </p>
+            <ul class="bullet-list">
+              <li>
+                Developed a <strong>Caesar Cipher</strong> encryption tool and a
+                <strong>Hangman</strong> game alongside other logic-based programs.
+              </li>
+              <li>
+                Focused on algorithm efficiency, string manipulation and user input
+                validation.
+              </li>
+              <li>
+                Built a strong foundation for backend development through practical,
+                hands-on problem solving.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Algorithms</span>
+              <span class="tag">String Manipulation</span>
+              <span class="tag">Input Validation</span>
+              <span class="tag">Problem Solving</span>
+            </div>
+          </article>
+
+          <article
+            class="project-card"
+            id="web-portfolio"
+            data-project
+            data-category="web"
+            data-reveal
+          >
+            <div class="project-head">
+              <h2>Professional Web Portfolio</h2>
+              <span class="date-badge">09/2025 – 10/2025</span>
+            </div>
+            <p>
+              A responsive personal portfolio created to present technical skills,
+              projects and academic milestones clearly to recruiters and collaborators.
+            </p>
+            <ul class="bullet-list">
+              <li>
+                Designed and deployed a responsive personal portfolio using
+                <strong>HTML, CSS and Tailwind CSS</strong>.
+              </li>
+              <li>
+                Optimised site performance and cross-device compatibility for a seamless
+                experience on desktop and mobile.
+              </li>
+              <li>
+                Applied clean UI/UX principles to present coding projects,
+                certifications and achievements effectively.
+              </li>
+            </ul>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Responsive Design</span>
+              <span class="tag">UI/UX</span>
+            </div>
+            <div class="project-links">
+              <a
+                class="text-link"
+                href="https://github.com/divyanshuchede71-hash/portfolio"
+                target="_blank"
+                rel="noopener"
+              >
+                View on GitHub ↗
+              </a>
+            </div>
+          </article>
         </div>
       </section>
 
-      <hr />
+      <section class="container" aria-label="More projects">
+        <div class="cta-panel" data-reveal>
+          <div>
+            <h2>Want to see more or collaborate?</h2>
+            <p>
+              Explore my public repositories on GitHub, or get in touch if you'd like
+              to discuss a project, internship or research opportunity.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a
+              class="btn btn-primary"
+              href="https://github.com/divyanshuchede71-hash"
+              target="_blank"
+              rel="noopener"
+            >
+              Visit GitHub ↗
+            </a>
+            <a class="btn btn-outline" href="contactme.html">Contact me</a>
+          </div>
+        </div>
+      </section>
     </main>
-    <footer>
-      <div class="footer">
-        <div class="first">
-          <h2>Divyanshu's Portfolio</h2>
-          <p style="color: gray; font-size: 0.9rem">
-            Passionate CSE student and aspiring Web Developer.
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <h3>Divyanshu Chede</h3>
+          <p>
+            CSE student at Government College of Engineering, Nagpur (Class of 2029,
+            currently in 4th semester) — building Python tools, web experiences and AI
+            experiments.
           </p>
         </div>
-        <div class="second">
-          <h2>Quick Links</h2>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
@@ -69,22 +489,48 @@
             <li><a href="contactme.html">Contact Me</a></li>
           </ul>
         </div>
-        <div class="third">
-          <h2>Contact</h2>
-          <p style="color: gray">Email: divyanshuchede71@gmail.com</p>
-          <p style="color: gray">Phone: +91 9309291459</p>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><a href="mailto:divyanshuchede71@gmail.com">divyanshuchede71@gmail.com</a></p>
+          <p><a href="tel:+919309291459">+91 9309291459</a></p>
+          <p>Nagpur, Maharashtra, India</p>
         </div>
-        <div class="fourth">
-          <h2>Connect</h2>
-          <p>
-            <a href="https://www.linkedin.com/in/dchede24">
-            LinkedIn</a></p>
-          <p><a href="https://github.com/divyanshuchede71-hash">GitHub</a></p>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li>
+              <a href="https://www.linkedin.com/in/dchede/" target="_blank" rel="noopener">
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/divyanshuchede71-hash"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://leetcode.com/u/divyanshuchede/"
+                target="_blank"
+                rel="noopener"
+              >
+                LeetCode
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
-      <div class="footer-rights">
-        Copyright &#169; | All Rights Reserved
+      <div class="footer-bottom">
+        <p>Copyright &#169; <span id="year">2026</span> Divyanshu Chede | All Rights Reserved</p>
       </div>
     </footer>
+
+    <script src="js/main.js"></script>
   </body>
 </html>
